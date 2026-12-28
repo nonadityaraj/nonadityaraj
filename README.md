@@ -49,7 +49,6 @@
 <span style="color:#2ea043;">Focus</span>     : AI • Deep Learning • Full Stack Dev
 <span style="color:#2ea043;">Current</span>   : <span style="color:#d2a8ff;">Building Industrial Symbiosis Platform</span>
 <span style="color:#2ea043;">Learning</span>  : Deep Learning, LLMs, System Design
-<span style="color:#2ea043;">Location</span>  : Ara, Bihar, India 🇮🇳
 <span style="color:#2ea043;">Email</span>     : nonadityaraj@gmail.com
 <span style="color:#2ea043;">LinkedIn</span>  : linkedin.com/in/nonadityaraj
 <span style="color:#2ea043;">X (Twitter)</span>: x.com/nonadityaraj
